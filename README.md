@@ -1,20 +1,32 @@
 
-### Mauricio Murcia
+<p align="center">
+  <img src="./portfolio-laptop.gif" width="220" alt="Animated developer laptop">
+</p>
 
-**Full Stack Developer · Software Engineering · Data Architecture**
+<h3 align="center">Mauricio Murcia</h3>
 
-Ciudad Juárez, Chihuahua, México
+<p align="center">
+  <strong>Full Stack Developer · Software Engineering · Data Architecture</strong>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauricio-murcia-529a6a404/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:murciamauricio921@gmail.com)
+<p align="center">Ciudad Juárez, Chihuahua, México</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mauricio-murcia-529a6a404/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:murciamauricio921@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ### Sobre mí
 
 Soy desarrollador Full Stack y estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital en la Universidad Tecnológica de Ciudad Juárez (UTCJ).
 
-Cuento con experiencia profesional en sistemas financieros empresariales, integraciones regulatorias, automatización de procesos y arquitectura de datos.
+Cuento con experiencia profesional en desarrollo de sistemas financieros empresariales, integraciones regulatorias, automatización de procesos y arquitectura de datos.
 
-Me apasiona construir soluciones tecnológicas desde cero, comprender las necesidades del negocio y participar en el ciclo completo de desarrollo de software, desde su conceptualización hasta su implementación en producción.
+Me interesa construir soluciones tecnológicas desde cero, comprender las necesidades del negocio y participar en el ciclo completo de desarrollo de software, desde el análisis de requerimientos hasta su implementación y validación.
 
 ### Proyectos destacados
 
@@ -22,13 +34,13 @@ Me apasiona construir soluciones tecnológicas desde cero, comprender las necesi
 
 Plataforma de gestión de equipos, incidencias y conocimiento técnico en laboratorios informáticos mediante visualización interactiva 3D.
 
-`Next.js` `TypeScript` `React` `PostgreSQL` `MongoDB`
+`Next.js` `TypeScript` `React` `Three.js` `Supabase` `PostgreSQL` `MongoDB`
 
 **[AppWeb-Clima](https://github.com/MauricioMurcia293847/AppWeb-Clima)**
 
 Plataforma meteorológica con geolocalización, exploración global 3D, comparación de modelos meteorológicos y pruebas automatizadas.
 
-`React` `TypeScript` `Node.js` `Open-Meteo` `Playwright`
+`React` `TypeScript` `Node.js` `Express` `Open-Meteo` `Vitest` `Playwright`
 
 [Demostración en vivo](https://app-web-clima-kappa.vercel.app)
 
@@ -36,7 +48,7 @@ Plataforma meteorológica con geolocalización, exploración global 3D, comparac
 
 Sistema web para el registro, asignación y seguimiento de incidencias vecinales, con gestión de usuarios, roles y geolocalización.
 
-`PHP` `MySQL`
+`PHP` `MySQL` `JavaScript` `Leaflet`
 
 [Demostración en vivo](https://vecireport.gt.tc)
 
@@ -82,19 +94,10 @@ Aplicación móvil para la creación, edición, búsqueda y organización de not
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-### Experiencia profesional
-
-**Full Stack Developer — Bitechi Soluciones**
-
-- Desarrollo y modernización de sistemas financieros con ASP.NET, VB.NET y SQL Server.
-- Implementación de integraciones financieras y regulatorias.
-- Arquitectura de datos, reportería y automatización de procesos.
-- Gestión de requerimientos, documentación técnica, pruebas y despliegues.
-- Desarrollo asistido por inteligencia artificial y coordinación de flujos multiagente.
-- Dirección de entrevistas y evaluaciones técnicas a desarrolladores.
 
 ### Formación académica
 
@@ -103,8 +106,6 @@ Aplicación móvil para la creación, edición, búsqueda y organización de not
 - Ingeniería en Tecnologías de la Información e Innovación Digital — En curso, finalización prevista en agosto de 2027.
 - Técnico Superior Universitario en Desarrollo de Software Multiplataforma — Titulado en agosto de 2026.
 
-### Desarrollo profesional
+### Intereses profesionales
 
-Mis principales áreas de interés son la ingeniería de software, el desarrollo Backend, la arquitectura de datos, la inteligencia artificial y la ciberseguridad.
-
-Actualmente continúo fortaleciendo mis fundamentos técnicos con el objetivo de especializarme progresivamente en ingeniería de inteligencia artificial y Machine Learning.
+Ingeniería de software, desarrollo Backend, arquitectura de software y de datos, automatización de procesos e inteligencia artificial aplicada al desarrollo de software.
